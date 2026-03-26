@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "react-bootstrap": "^2.10.10"
+  },
+  "devDependencies": {
+    "workbox-webpack-plugin": "^7.4.0"
+  }
+}
